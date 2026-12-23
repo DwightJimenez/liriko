@@ -4,7 +4,7 @@ import AddSongPanel from './components/AddSongPanel';
 import EditSlideModal from './components/EditSlideModal';
 import PresenterModal from './components/PresenterModal';
 import SavePptxModal from './components/SavePptxModal';
-import SetlistSidebar from './components/SetlistSidebar';
+import SetlistSidebar from './components/SetListSidebar';
 import SlideGrid from './components/SlideGrid';
 import { exportSlidesToPptx } from './utils/exportPptx';
 import { buildDeckSlides, countDeduplicatedSlides } from './utils/lyricsParser';
